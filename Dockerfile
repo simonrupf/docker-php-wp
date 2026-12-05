@@ -1,4 +1,4 @@
-FROM simonrupf/php:0.6.1
+FROM simonrupf/php:0.6.2
 USER 0:0
 RUN apk add --no-cache \
     php85-curl \

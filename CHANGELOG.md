@@ -1,5 +1,9 @@
 # PHP for Wordpress change log
 
+## 0.6.2
+
+update to Alpine 3.25 / php 8.5.13
+
 ## 0.6.1
 
 update to php 8.5.12
